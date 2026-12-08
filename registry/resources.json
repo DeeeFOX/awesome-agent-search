@@ -432,6 +432,18 @@
       "public": true
     },
     {
+      "id": "desearch-search-api-research",
+      "title": "Desearch Search API research",
+      "type": "research",
+      "ecosystem": "multi-agent",
+      "summary": "Research report on Desearch Search API as a hosted web search option for coding agents.",
+      "language": "en",
+      "path": "docs/research/desearch-search-api.md",
+      "tags": ["research", "search", "desearch", "hosted-api", "privacy"],
+      "maturity": "starter",
+      "public": true
+    },
+    {
       "id": "brave-search-api-research-zh-cn",
       "title": "Brave Search API 调研",
       "type": "research",
