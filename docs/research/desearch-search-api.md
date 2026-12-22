@@ -29,12 +29,12 @@ printf 'Authorization: %s\n' "$DESEARCH_API_KEY" |
 
 ## Official Sources
 
-- [Desearch Search API product page](https://www.desearch.ai/search-api)
-- [Search API reference](https://www.desearch.ai/docs/api-reference/post-search)
-- [Search API guide and response fields](https://www.desearch.ai/docs/guide/apis/search-api)
-- [Authentication and API keys](https://www.desearch.ai/docs/guide/introduction/api-keys)
-- [Privacy policy](https://www.desearch.ai/privacy)
-- [Security and retention documentation](https://www.desearch.ai/docs/guide/introduction/security-and-compliance)
+- [Desearch Search API product page](https://www.desearch.ai/search-api?utm_source=github&utm_medium=referral)
+- [Search API reference](https://www.desearch.ai/docs/api-reference/post-search?utm_source=github&utm_medium=referral)
+- [Search API guide and response fields](https://www.desearch.ai/docs/guide/apis/search-api?utm_source=github&utm_medium=referral)
+- [Authentication and API keys](https://www.desearch.ai/docs/guide/introduction/api-keys?utm_source=github&utm_medium=referral)
+- [Privacy policy](https://www.desearch.ai/privacy?utm_source=github&utm_medium=referral)
+- [Security and retention documentation](https://www.desearch.ai/docs/guide/introduction/security-and-compliance?utm_source=github&utm_medium=referral)
 
 ## Findings
 
